@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "todo": "Gym",
+    "time": "8:30 AM"
+  },
+  {
+    "id": 3,
+    "todo": "AutoCad class",
+    "time": "1:30 PM"
+  }
+]
